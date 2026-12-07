@@ -16,15 +16,13 @@
 
 ## About
 
-I'm a **Software Engineer** based in **Douala, Cameroon**, focused on building practical, reliable and well-structured digital products. I enjoy turning ideas and requirements into thoughtful user experiences and production-ready software, with an emphasis on clean architecture, maintainability and attention to detail.
+I'm a **Software Engineer** based in **Douala, Cameroon**, focused on designing, developing and maintaining scalable web and mobile applications. My work involves software architecture, API design, database modeling, application development and system integration, with a strong emphasis on clean code, maintainability, performance and reliability.
 
-- **Software Engineer at [HES Digital Service](https://www.hesdigitalservices.com/)**, contributing to web and mobile products that solve real business and organizational needs.
-
-- **Front-end developer on [NEXMA](https://melturham.me/projects/nexma)** (web and mobile), a SaaS for managing teams and organizations, and on **[Multi-Services EG](https://melturham.me/projects/multi-services-eg)**, a services business with an online shop and admin dashboard.
-
-- **Master's degree in Software Engineering**, Coastal University Institute (IUC), Douala, 2026.
-
-- **Languages:** French (native) · English (improving)
+- **Software Engineer at [HES Digital Service](https://www.hesdigitalservices.com/)**, contributing to the design and development of web and mobile applications, implementing features and integrating services to address business requirements.
+- **NEXMA & Multi-Services EG:** Contributing to the development of a multi-platform SaaS solution for organizational management, as well as a business platform featuring an online store and administrative dashboard.
+- **Engineering practices:** Clean Architecture, RESTful API design, relational and NoSQL database modeling, authentication and authorization, third-party integrations, testing and maintainable codebases.
+- **Master's Degree in Software Engineering**, Coastal University Institute (IUC), Douala, 2026.
+- **Languages:** French (native) · English (improving).
 
 ## Tech stack & tools
 
